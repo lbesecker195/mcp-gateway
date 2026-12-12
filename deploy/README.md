@@ -119,3 +119,8 @@ separate from your personal key so it can be revoked on its own.
 A tighter option worth considering: give CI a non-root user with a narrow sudoers entry
 instead of root. The deploy needs `systemctl restart mcp-gateway`, `nginx -t`, `systemctl
 reload nginx` and write access to `/opt/mcp-gateway` — much less than root.
+
+## See it live
+
+- [pay-per-call MCP tools](https://gateway.mcpharbor.dev/): public-data tools at $0.0001 a call
+- [add an MCP gateway to VS Code](https://gateway.mcpharbor.dev/try): set-up for each client
