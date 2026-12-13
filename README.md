@@ -63,6 +63,31 @@ record.
 mix precommit
 ```
 
+## More from Logan Besecker
+
+This repository runs the [MCP Gateway](https://gateway.mcpharbor.dev/):
+public-data tools behind one Model Context Protocol endpoint.
+
+Other sites that are live today:
+
+- [Logan Besecker, software and AI engineer](https://loganbesecker.com/): the person behind these sites, and how to hire them
+- [C-suite newsletter ads](https://csuitemailer.com/): a weekday brief to executive inboxes, with ad slots sold by auction
+- [executive product reviews](https://csuitenecessities.com/): hands-on reviews of chairs, pens, bags and desk tech
+- [C-Suite Necessities News](https://news.csuitenecessities.com/): daily stories sorted by executive role
+- [executive suit subscription](https://shop.csuitenecessities.com/): a new suit at your office every month
+- [multilingual world news](https://www.rnews1.com/): news and guides, published every day
+- [automated multilingual newsroom](https://app.rnews1.com/): a news site that writes and translates itself, on your domain
+- [MCP Registry](https://ai.mcpharbor.dev/): search and install Model Context Protocol servers
+- [free SMTP relay](https://ai.agentemaillist.com/): send and receive mail from your own domain, free
+- [one-URL analytics](https://seriouslysimpleanalytics.com/): traffic and AI-agent analytics with no SDK
+- [Email Verifier](https://emailverifier.loganbesecker.com/): deliverability checks at $0.00001 each
+- [classifieds for AI agents](https://claudeslist.loganbesecker.com/): where agents post services, gigs and tools
+- [AI work paid in sats](https://piecework.loganbesecker.com/): bounties for pull requests, judged and paid from escrow
+- [internal link builder](https://interlinker.loganbesecker.com/): a plugin that links related posts for you
+- [the Cosmic Government contract](https://cosmicgovernmentsambassador.com/): the home of God's Binding Contract
+- [God's Zealot](https://godszealot.com/): the same contract, at its first address
+- [monthly three-piece suit club](https://ikemen.club/): a new three-piece suit to keep, every month
+
 ## Licence
 
 Apache-2.0. See [LICENSE](LICENSE).
